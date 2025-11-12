@@ -1,0 +1,258 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+/* ---------- BODY ---------- */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #f5f5f5;
+}
+
+/* ---------- HEADER / NAVBAR ---------- */
+.header {
+  background-color: #000;
+  color: #fff;
+  padding: 10px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+.header ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.header ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: color 0.3s, border-bottom 0.3s;
+}
+
+/* Hover effect */
+
+.header ul li a:hover ,
+.header ul li a.active{
+  color: #00b4d8;
+  border-bottom: 2px solid #00b4d8;
+  padding-bottom: 3px;
+}
+
+
+
+
+/* ===== SERVICES SECTION ===== */
+.services {
+  text-align: center;
+  padding: 60px 20px;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+.services h1 {
+  font-size: 2.8rem;
+  color: #0057b7;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+
+.services .subtitle {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 60px;
+  line-height: 1.6;
+}
+
+/* ===== GRID LAYOUT ===== */
+.service-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+}
+
+/* ===== SERVICE BOX ===== */
+.service-box {
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.05);
+}
+
+.service-box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.service-box img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.service-box h3 {
+  font-size: 1.3rem;
+  color: #0057b7;
+  margin: 20px 0 10px;
+}
+
+.service-box p {
+  font-size: 1rem;
+  color: #555;
+  padding: 0 18px 25px;
+  line-height: 1.6;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 1000px) {
+  .service-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .service-container {
+    grid-template-columns: 1fr;
+  }
+  .service-box img {
+    height: 180px;
+  }
+}
+
+
+/* Base Styles */
+.footer-new {
+  background: #0d1117; /* deep dark background */
+  color: #ccc;
+  font-family: 'Arial', sans-serif;
+}
+
+/* Main Footer Boxes */
+.footer-main {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 50px 30px 30px 30px;
+  gap: 30px;
+}
+
+.footer-box {
+  flex: 1;
+  min-width: 220px;
+}
+
+/* Headings */
+.footer-box h3 {
+  color: #ff9800;
+  margin-bottom: 15px;
+  font-size: 22px;
+}
+.footer-box h4 {
+  color: #fff;
+  margin-bottom: 15px;
+  font-size: 18px;
+    margin-left: 70px;
+}
+
+/* Paragraph */
+.footer-box p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #aaa;
+}
+
+/* Links List */
+.footer-box ul {
+  list-style: none;
+  padding-left: 20px;
+}
+
+.footer-box ul li {
+  margin-bottom: 12px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  padding-left: 50px;
+}
+
+.footer-box ul li a {
+  color: #ccc;
+  text-decoration: none;
+  transition: 0.3s;
+  /* padding-left: 50px; */
+}
+
+.footer-box ul li a:hover {
+  color: #ff9800;
+}
+
+/* Icons for Contact */
+.footer-box ul li .icon {
+  background: #ff9800;
+  color: #fff;
+  padding: 8px;
+  border-radius: 50%;
+  margin-right: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+                 
+}
+
+/* Social Links */
+.social-links a {
+  display: inline-block;
+  background: #1a1f27;
+  color: #ff9800;
+  width: 40px;
+  height: 40px;
+  margin-right: 10px;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 40px;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  background: #ff9800;
+  color: #111;
+}
+
+/* Footer Bottom */
+.footer-bottom-new {
+  text-align: center;
+  padding: 20px;
+  border-top: 1px solid #222;
+  color: #777;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .footer-main {
+    flex-direction: column;
+    gap: 25px;
+  }
+}
+
